@@ -1,0 +1,12 @@
+# python
+__pycache__/
+*.pyc
+
+# tool output
+*.json
+
+# editor / OS
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
